@@ -34,6 +34,20 @@
 
 ---
 
+## 🎯 Servicios · Qué construyo
+
+- **E-commerce & productos digitales** — tiendas y catálogos con Nuxt + Vue, Prisma, Supabase y Stripe, desplegables en producción.
+- **Sistemas full-stack de alto rendimiento** — APIs, bases de datos, escalabilidad y performance.
+- **Debugging & arquitectura de sistemas complejos** — Android, SMS/RCS, visión por frame mapping, CI/CD + observabilidad.
+
+## 🏗️ Proyectos destacados
+
+- **E-commerce / productos digitales** — catálogo o tienda construida a producción con stack moderno (Nuxt/Vue + Supabase/Stripe).
+- **Herramienta ligera** — utilidad o workflow con despliegue rápido.
+- **Sistema complejo** — resolución de bugs de integración y performance (SMS/RCS, visión por frame mapping).
+
+---
+
 ## 01 · About
 
 ![01 About - Hello, I'm 0noxtackore.](img/title-about.svg)
