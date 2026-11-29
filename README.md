@@ -34,17 +34,17 @@
 
 ---
 
-## 🎯 Servicios · Qué construyo
+## <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg> Services & What I Build
 
-- **E-commerce & productos digitales** — tiendas y catálogos con Nuxt + Vue, Prisma, Supabase y Stripe, desplegables en producción.
-- **Sistemas full-stack de alto rendimiento** — APIs, bases de datos, escalabilidad y performance.
-- **Debugging & arquitectura de sistemas complejos** — Android, SMS/RCS, visión por frame mapping, CI/CD + observabilidad.
+- **E-commerce & digital products** — stores/catalogs built with Nuxt + Vue, Prisma, Supabase and Stripe, deployable in production.
+- **High-performance full-stack systems** — APIs, databases, scalability and performance engineering.
+- **Complex debugging & architecture** — Android, SMS/RCS, frame mapping, CI/CD + observability.
 
-## 🏗️ Proyectos destacados
+## <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg> Featured Projects
 
-- **E-commerce / productos digitales** — catálogo o tienda construida a producción con stack moderno (Nuxt/Vue + Supabase/Stripe).
-- **Herramienta ligera** — utilidad o workflow con despliegue rápido.
-- **Sistema complejo** — resolución de bugs de integración y performance (SMS/RCS, visión por frame mapping).
+- **E-commerce / digital products** — catalog or store built in production with a modern stack (Nuxt/Vue + Supabase/Stripe).
+- **Lightweight tool** — utility or workflow with fast deployment.
+- **Complex system** — integration and performance bug resolution (SMS/RCS, frame mapping).
 
 ---
 
