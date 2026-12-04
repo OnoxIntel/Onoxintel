@@ -22,14 +22,16 @@
 
 <div align="left">
 
+<!-- RECENT_PROJECTS:START -->
 | Project | Description | Stack |
 |---|---|---|
-| [polyxios](https://github.com/OnoxIntel/polyxios) | Fast, clean mesh I/O for Python. Read and write 3D mesh files in one line. | Python |
-| [Aguickore](https://github.com/OnoxIntel/Aguickore) | Agent-User Interaction protocol for decoupling AI agent logic from the frontend via real-time event streaming. | TypeScript |
-| [Fluxckore](https://github.com/OnoxIntel/Fluxckore) | Lightweight tool to synchronize digital workflows and eliminate system bottlenecks. | Python |
-| [PainHunter](https://github.com/OnoxIntel/PainHunter) | Repository for tracking, analyzing, and managing technical friction and codebase pain points. | JavaScript |
-| [0noxRadior](https://github.com/OnoxIntel/0noxRadior) | Tactical ultrasonic radar simulator with telemetry, console UI, and Arduino/ESP32 support. | JavaScript |
-| [File-Host](https://github.com/OnoxIntel/File-Host) | Lightweight web app for cloud file hosting and quick sharing, optimized for fast deployment. | JavaScript |
+| [Aguickore](https://github.com/OnoxIntel/Aguickore) | The standard Agent-User Interaction protocol. It decouples your AI agent logic from the frontend via real-time event streaming and state sy… | TypeScript |
+| [Fluxckore](https://github.com/OnoxIntel/Fluxckore) | Fluxckore is a lightweight, high-performance tool designed to synchronize digital workflows and eliminate system bottlenecks. By leveraging… | Python |
+| [PainHunter](https://github.com/OnoxIntel/PainHunter) | PainHunter: A specialized development repository designed to track, analyze, and manage technical friction, system bottlenecks, or codebase… | JavaScript |
+| [The-Spectacular-Spider-man-Brand-New-Day-Game](https://github.com/OnoxIntel/The-Spectacular-Spider-man-Brand-New-Day-Game) | The Spectacular Spider-Man: Brand New Day is a 2D action-adventure game where you swing, fight, and protect New York City as the legendary… | Python |
+| [Auloava](https://github.com/OnoxIntel/Auloava) | Auloava affiliate store: a Vue e-commerce frontend with a product catalog and admin panel. | JavaScript |
+| [0noxRadior](https://github.com/OnoxIntel/0noxRadior) | Tactical ultrasonic radar simulator — 0–180° servo sweep, Web Serial & WebSocket telemetry, military console UI and gamified field merits.… | JavaScript |
+<!-- RECENT_PROJECTS:END -->
 
 </div>
 
