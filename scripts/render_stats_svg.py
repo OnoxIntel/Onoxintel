@@ -29,8 +29,8 @@ TILE = "#161b22"
 FRAME = "#30363d"
 MUTED = "#7d8590"
 INK = "#e6edf3"
-GREEN = "#22c55e"
-BAR = "#b91c1c"
+GREEN = "#a78bfa"
+BAR = "#6d28d9"
 
 W, H = 840, 880                      # == avi-ascii.svg canvas
 PAD = 20

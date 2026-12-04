@@ -34,8 +34,8 @@ total = data["total"]["lastYear"]
 
 # ---- layout ----
 CELL, GAP, RAD, LEFT, TOP = 13, 3, 2.5, 34, 24
-COLORS = ["#161b22", "#3f1d1d", "#7f1d1d", "#b91c1c", "#ef4444"]
-FLASH = "#fca5a5"
+COLORS = ["#161b22", "#2d1b4e", "#5b21b6", "#7c3aed", "#a78bfa"]
+FLASH = "#c4b5fd"
 GRAY = "#7d8590"
 MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]
 

@@ -22,8 +22,8 @@
 <p><b>Software Architect · Builder of high-performance systems</b></p>
 
 <p align="center">
-  <a href="https://github.com/OnoxIntel"><img src="https://img.shields.io/badge/GitHub-OnoxIntel-111827?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=991B1B" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/angello-aponte-onofrietti"><img src="https://img.shields.io/badge/LinkedIn-Angello_Aponte_Onofrietti-111827?style=for-the-badge&logo=linkedin&logoColor=F8FAFC&labelColor=166534" alt="LinkedIn"></a>
+  <a href="https://github.com/OnoxIntel"><img src="https://img.shields.io/badge/GitHub-OnoxIntel-111827?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=6D28D9" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/angello-aponte-onofrietti"><img src="https://img.shields.io/badge/LinkedIn-Angello_Aponte_Onofrietti-111827?style=for-the-badge&logo=linkedin&logoColor=F8FAFC&labelColor=4C1D95" alt="LinkedIn"></a>
 </p>
 
 <br>
