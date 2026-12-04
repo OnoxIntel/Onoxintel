@@ -5,7 +5,7 @@ Usage: python generate_streak_svg.py [username] [output.svg]
 """
 import sys, json, os, datetime, urllib.request
 
-USER = sys.argv[1] if len(sys.argv) > 1 else "0noxtackore"
+USER = sys.argv[1] if len(sys.argv) > 1 else "OnoxIntel"
 OUT  = sys.argv[2] if len(sys.argv) > 2 else "streak.svg"
 
 def get_data(user):
@@ -34,8 +34,8 @@ total = data["total"]["lastYear"]
 
 # ---- layout ----
 CELL, GAP, RAD, LEFT, TOP = 13, 3, 2.5, 34, 24
-COLORS = ["#161b22", "#1E40AF", "#1D4ED8", "#2563EB", "#60A5FA"]
-FLASH = "#93C5FD"
+COLORS = ["#161b22", "#3f1d1d", "#7f1d1d", "#b91c1c", "#ef4444"]
+FLASH = "#fca5a5"
 GRAY = "#7d8590"
 MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]
 
