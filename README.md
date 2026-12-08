@@ -1,7 +1,7 @@
 <div align="center">
 
 <h3><code>OnoxIntel@github ~ $ ./contributions.sh</code></h3>
-<img src="https://raw.githubusercontent.com/OnoxIntel/Onoxintel/main/contrib-heatmap.svg?v=94d79b20e0d9" width="860" alt="OnoxIntel's GitHub contribution graph — auto-refreshed daily" />
+<img src="https://raw.githubusercontent.com/OnoxIntel/Onoxintel/main/contrib-heatmap.svg?v=92e1b6fbb3b9" width="860" alt="OnoxIntel's GitHub contribution graph — auto-refreshed daily" />
 
 <br>
 <br>
@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td valign="top"><img src="https://raw.githubusercontent.com/OnoxIntel/Onoxintel/main/avi-ascii.svg?v=a917b81db605" width="420" alt="OnoxIntel — ASCII portrait" /></td>
-<td valign="top"><img src="https://raw.githubusercontent.com/OnoxIntel/Onoxintel/main/stats.svg?v=7725b467189e" width="420" alt="OnoxIntel's GitHub streak and contribution stats — auto-refreshed daily" /></td>
+<td valign="top"><img src="https://raw.githubusercontent.com/OnoxIntel/Onoxintel/main/stats.svg?v=02a4d594a97d" width="420" alt="OnoxIntel's GitHub streak and contribution stats — auto-refreshed daily" /></td>
 </tr>
 </table>
 
@@ -25,12 +25,12 @@
 <!-- RECENT_PROJECTS:START -->
 | Project | Description | Stack |
 |---|---|---|
-| [llm-api](https://github.com/OnoxIntel/llm-api) | — | Python |
+| [workflow-engine](https://github.com/OnoxIntel/workflow-engine) | Workflow engine for DAG-based task pipelines with retries, parallel workers, PostgreSQL/Redis state, and a FastAPI control plane. Documente… | Python |
+| [llm-api](https://github.com/OnoxIntel/llm-api) | Documented solution for reproducible LLM evaluation: run prompt datasets across models, track latency/tokens/cost/exact-match metrics, and… | Python |
 | [Fluxckore](https://github.com/OnoxIntel/Fluxckore) | Fluxckore is a lightweight, high-performance tool designed to synchronize digital workflows and eliminate system bottlenecks. By leveraging… | Python |
 | [The-Spectacular-Spider-man-Brand-New-Day-Game](https://github.com/OnoxIntel/The-Spectacular-Spider-man-Brand-New-Day-Game) | The Spectacular Spider-Man: Brand New Day is a 2D action-adventure game where you swing, fight, and protect New York City as the legendary… | Python |
 | [Auloava](https://github.com/OnoxIntel/Auloava) | Auloava affiliate store: a Vue e-commerce frontend with a product catalog and admin panel. | JavaScript |
 | [0noxRadior](https://github.com/OnoxIntel/0noxRadior) | Tactical ultrasonic radar simulator — 0–180° servo sweep, Web Serial & WebSocket telemetry, military console UI and gamified field merits.… | JavaScript |
-| [File-Host](https://github.com/OnoxIntel/File-Host) | Lightweight web application for cloud file hosting and quick sharing, built for fast deployment and optimized performance on Netlify. | JavaScript |
 <!-- RECENT_PROJECTS:END -->
 
 </div>
