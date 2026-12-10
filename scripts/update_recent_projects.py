@@ -16,6 +16,9 @@ import requests
 USERNAME = os.environ.get("GH_PROFILE_USER", "OnoxIntel")
 README_PATH = os.path.join(os.path.dirname(__file__), "..", "README.md")
 MAX_PROJECTS = int(os.environ.get("MAX_RECENT_PROJECTS", "6"))
+# Orden curado: "a,b,c". Los primeros de esta lista se muestran primero
+# (en ese orden) y el resto se rellena con los repos mas recientes.
+FEATURED = [r.strip() for r in os.environ.get("FEATURED_REPOS", "").split(",") if r.strip()]
 START = "<!-- RECENT_PROJECTS:START -->"
 END = "<!-- RECENT_PROJECTS:END -->"
 
@@ -37,7 +40,7 @@ def fetch_repos():
 
 
 def pick_repos(repos):
-    selected = []
+    by_name = {}
     for repo in repos:
         if repo.get("private") or repo.get("fork") or repo.get("archived"):
             continue
@@ -47,6 +50,22 @@ def pick_repos(repos):
         # Skip the profile README repo itself
         if name.lower() == USERNAME.lower():
             continue
+        by_name[name] = repo
+
+    selected = []
+    for name in FEATURED:
+        repo = by_name.pop(name, None)
+        if repo is not None:
+            selected.append(repo)
+        if len(selected) >= MAX_PROJECTS:
+            return selected
+
+    for repo in repos:  # relleno: mas recientemente empujados
+        name = (repo.get("name") or "").strip()
+        if name not in by_name:
+            continue
+        if not (repo.get("description") or "").strip():
+            continue  # sin descripcion no aporta nada a la tabla
         selected.append(repo)
         if len(selected) >= MAX_PROJECTS:
             break

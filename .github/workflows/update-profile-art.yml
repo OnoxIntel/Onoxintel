@@ -40,6 +40,9 @@ jobs:
       - name: Update recent projects
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Orden curado de proyectos: edita esta lista para cambiar
+          # que se muestra en el README y en que orden.
+          FEATURED_REPOS: "iron-gate,sentine-mind,llm-api,workflow-engine,Fluxckore,The-Spectacular-Spider-man-Brand-New-Day-Game"
         run: python scripts/update_recent_projects.py
 
       - name: Bust image cache in README

@@ -25,12 +25,12 @@
 <!-- RECENT_PROJECTS:START -->
 | Project | Description | Stack |
 |---|---|---|
-| [workflow-engine](https://github.com/OnoxIntel/workflow-engine) | Workflow engine for DAG-based task pipelines with retries, parallel workers, PostgreSQL/Redis state, and a FastAPI control plane. Documente… | Python |
-| [The-Spectacular-Spider-man-Brand-New-Day-Game](https://github.com/OnoxIntel/The-Spectacular-Spider-man-Brand-New-Day-Game) | The Spectacular Spider-Man: Brand New Day is a 2D action-adventure game where you swing, fight, and protect New York City as the legendary… | Python |
+| [iron-gate](https://github.com/OnoxIntel/iron-gate) | Is a sanitized, professional deliverable package for an authorized web and API penetration test of a B2B e-commerce platform, including OWA… | Python |
 | [sentine-mind](https://github.com/OnoxIntel/sentine-mind) | A sanitized security assessment case study for an LLM-powered customer support platform. Covers prompt injection/data leakage testing, web/… | Python |
-| [Repeat-After-Me](https://github.com/OnoxIntel/Repeat-After-Me) | — | JavaScript |
-| [PlusCode_Academy](https://github.com/OnoxIntel/PlusCode_Academy) | +code is a high-performance Academic Management System built with Vue 3. It’s designed to automate student enrollment, track financial flow… | JavaScript |
-| [Onoxfri-v1.1](https://github.com/OnoxIntel/Onoxfri-v1.1) | Onoxfri is a secure, web‑based inventory system designed to manage products, stock, pricing, and users, replacing traditional Excel workflo… | Vue |
+| [llm-api](https://github.com/OnoxIntel/llm-api) | Documented solution for reproducible LLM evaluation: run prompt datasets across models, track latency/tokens/cost/exact-match metrics, and… | Python |
+| [workflow-engine](https://github.com/OnoxIntel/workflow-engine) | Workflow engine for DAG-based task pipelines with retries, parallel workers, PostgreSQL/Redis state, and a FastAPI control plane. Documente… | Python |
+| [Fluxckore](https://github.com/OnoxIntel/Fluxckore) | Fluxckore is a lightweight, high-performance tool designed to synchronize digital workflows and eliminate system bottlenecks. By leveraging… | Python |
+| [The-Spectacular-Spider-man-Brand-New-Day-Game](https://github.com/OnoxIntel/The-Spectacular-Spider-man-Brand-New-Day-Game) | The Spectacular Spider-Man: Brand New Day is a 2D action-adventure game where you swing, fight, and protect New York City as the legendary… | Python |
 <!-- RECENT_PROJECTS:END -->
 
 </div>
