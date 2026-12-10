@@ -1,7 +1,7 @@
 <div align="center">
 
 <h3><code>OnoxIntel@github ~ $ ./contributions.sh</code></h3>
-<img src="https://raw.githubusercontent.com/OnoxIntel/Onoxintel/main/contrib-heatmap.svg?v=810bf3e94170" width="860" alt="OnoxIntel's GitHub contribution graph — auto-refreshed daily" />
+<img src="https://raw.githubusercontent.com/OnoxIntel/Onoxintel/main/contrib-heatmap.svg?v=2a3943b50b7a" width="860" alt="OnoxIntel's GitHub contribution graph — auto-refreshed daily" />
 
 <br>
 <br>
@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td valign="top"><img src="https://raw.githubusercontent.com/OnoxIntel/Onoxintel/main/avi-ascii.svg?v=a917b81db605" width="420" alt="OnoxIntel — ASCII portrait" /></td>
-<td valign="top"><img src="https://raw.githubusercontent.com/OnoxIntel/Onoxintel/main/stats.svg?v=73475ae49ae7" width="420" alt="OnoxIntel's GitHub streak and contribution stats — auto-refreshed daily" /></td>
+<td valign="top"><img src="https://raw.githubusercontent.com/OnoxIntel/Onoxintel/main/stats.svg?v=3b0698546230" width="420" alt="OnoxIntel's GitHub streak and contribution stats — auto-refreshed daily" /></td>
 </tr>
 </table>
 
@@ -26,11 +26,11 @@
 | Project | Description | Stack |
 |---|---|---|
 | [workflow-engine](https://github.com/OnoxIntel/workflow-engine) | Workflow engine for DAG-based task pipelines with retries, parallel workers, PostgreSQL/Redis state, and a FastAPI control plane. Documente… | Python |
-| [llm-api](https://github.com/OnoxIntel/llm-api) | Documented solution for reproducible LLM evaluation: run prompt datasets across models, track latency/tokens/cost/exact-match metrics, and… | Python |
-| [Fluxckore](https://github.com/OnoxIntel/Fluxckore) | Fluxckore is a lightweight, high-performance tool designed to synchronize digital workflows and eliminate system bottlenecks. By leveraging… | Python |
 | [The-Spectacular-Spider-man-Brand-New-Day-Game](https://github.com/OnoxIntel/The-Spectacular-Spider-man-Brand-New-Day-Game) | The Spectacular Spider-Man: Brand New Day is a 2D action-adventure game where you swing, fight, and protect New York City as the legendary… | Python |
-| [Auloava](https://github.com/OnoxIntel/Auloava) | Auloava affiliate store: a Vue e-commerce frontend with a product catalog and admin panel. | JavaScript |
-| [0noxRadior](https://github.com/OnoxIntel/0noxRadior) | Tactical ultrasonic radar simulator — 0–180° servo sweep, Web Serial & WebSocket telemetry, military console UI and gamified field merits.… | JavaScript |
+| [sentine-mind](https://github.com/OnoxIntel/sentine-mind) | A sanitized security assessment case study for an LLM-powered customer support platform. Covers prompt injection/data leakage testing, web/… | Python |
+| [Repeat-After-Me](https://github.com/OnoxIntel/Repeat-After-Me) | — | JavaScript |
+| [PlusCode_Academy](https://github.com/OnoxIntel/PlusCode_Academy) | +code is a high-performance Academic Management System built with Vue 3. It’s designed to automate student enrollment, track financial flow… | JavaScript |
+| [Onoxfri-v1.1](https://github.com/OnoxIntel/Onoxfri-v1.1) | Onoxfri is a secure, web‑based inventory system designed to manage products, stock, pricing, and users, replacing traditional Excel workflo… | Vue |
 <!-- RECENT_PROJECTS:END -->
 
 </div>
