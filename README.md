@@ -1,7 +1,7 @@
 <div align="center">
 
 <h3><code>OnoxIntel@github ~ $ ./contributions.sh</code></h3>
-<img src="https://raw.githubusercontent.com/OnoxIntel/Onoxintel/main/contrib-heatmap.svg?v=b0944368f4b9" width="860" alt="OnoxIntel's GitHub contribution graph — auto-refreshed daily" />
+<img src="https://raw.githubusercontent.com/OnoxIntel/Onoxintel/main/contrib-heatmap.svg?v=e2b51fc902cc" width="860" alt="OnoxIntel's GitHub contribution graph — auto-refreshed daily" />
 
 <br>
 <br>
@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td valign="top"><img src="https://raw.githubusercontent.com/OnoxIntel/Onoxintel/main/avi-ascii.svg?v=a917b81db605" width="420" alt="OnoxIntel — ASCII portrait" /></td>
-<td valign="top"><img src="https://raw.githubusercontent.com/OnoxIntel/Onoxintel/main/stats.svg?v=67d36b6e1bca" width="420" alt="OnoxIntel's GitHub streak and contribution stats — auto-refreshed daily" /></td>
+<td valign="top"><img src="https://raw.githubusercontent.com/OnoxIntel/Onoxintel/main/stats.svg?v=5b3f3affa18a" width="420" alt="OnoxIntel's GitHub streak and contribution stats — auto-refreshed daily" /></td>
 </tr>
 </table>
 
